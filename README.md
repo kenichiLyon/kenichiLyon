@@ -38,12 +38,6 @@
 ------- Maintainer / self develop
 
 
-## Interest Project
-
-**sealdice-core**:
- <https://github.com/sealdice/sealdice-core>
- ---------- Manual & Core Contributor and Organization member
-
 ## Competition Project
 
 **loong64-go**: 2026 China SoftWare Cup (中国软件杯)- B1:An LLM for Education Review in LoongArch64
