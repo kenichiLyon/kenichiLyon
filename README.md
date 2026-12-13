@@ -45,4 +45,4 @@
 
 ## More
 
-My Blog
+My Blog: https://blog.kenichilyon.dpdns.org
